@@ -1,0 +1,7 @@
+background:AAAAAA
+grid:FFAA55
+constraint:FF55FF
+isomorphic:FF5500
+harness:FF5500
+highlight:FFFFFF
+shadow:2A2A2A
